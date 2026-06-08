@@ -18,6 +18,8 @@ I build AI/ML systems that ship. From LLM evaluation frameworks running across t
 ## 🚀 Start Here
 
 - **[🦞 ClawMetry](https://github.com/vivekchand/clawmetry)** (open source) : Real-time observability dashboard for AI agents. `pip install clawmetry && clawmetry`, zero config, read-only, DuckDB-first. Tracks cost, tokens, and behavior across 12+ agent runtimes (OpenClaw, NVIDIA NemoClaw, Claude Code, Codex, Cursor, Aider, Goose, and more).
+- **[🔁 flywheel.md](https://flywheel.md)** (open standard) : The loop your AI coding agents follow to ship a change, prove it in production, and improve. A companion file to AGENTS.md and SOUL.md. ([repo](https://github.com/vivekchand/flywheel.md))
+- **[🖥️ ClawMetry for Mac](https://github.com/vivekchand/clawmetry-mac)** (open source) : Native macOS menu-bar app for ClawMetry. Your agent fleet's cost and health, one click away in the menu bar.
 - **⚖️ Judge LLM Evaluation Framework** : Automated LLM-as-judge evaluation that replaced manual QA at scale. Powers evaluation across 15,000+ agents and delivered roughly 7x faster iteration cycles.
 - **🕉️ [VedicVoice](https://vedicvoice.app/)** : A Sanskrit digital library with AI-powered text-to-speech, giving voice to classical texts.
 - **🎧 [HeyMaya](https://heymaya.app/)** : A voice-controlled AI music DJ with a natural-language interface, built end to end in a week.
