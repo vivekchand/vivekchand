@@ -1,8 +1,8 @@
 # Hi, I'm Vivek 👋
 
-📍 Amsterdam · 🤖 AI Engineering @ [Booking.com](https://booking.com) · 🦞 Building [ClawMetry](https://github.com/vivekchand/clawmetry) for the AI-agent era
+📍 Amsterdam · 🤖 AI Engineering @ [Booking.com](https://booking.com) · 🦞 Building [ClawMetry](https://github.com/vivekchand/clawmetry)
 
-I build AI/ML systems that ship — from LLM evaluation frameworks running across thousands of agents in production, to open-source observability tools for autonomous agents. I like first-principles products with no bloat, and I care about shipping over polishing forever.
+I build AI/ML systems that ship. From LLM evaluation frameworks running across thousands of agents in production, to open-source observability tools for autonomous agents. I like first-principles products with no bloat, and I care about shipping over polishing forever.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -17,29 +17,29 @@ I build AI/ML systems that ship — from LLM evaluation frameworks running acros
 
 ## 🚀 Start Here
 
-- **[🦞 ClawMetry](https://github.com/vivekchand/clawmetry)** — Open-source, real-time observability dashboard for AI agents. `pip install clawmetry && clawmetry` — zero config, read-only, DuckDB-first. Tracks cost, tokens, and behavior across 12+ agent runtimes (OpenClaw, Claude Code, Codex, Cursor, Aider, Goose, and more).
-- **⚖️ Judge LLM Evaluation Framework** — Automated LLM-as-judge evaluation that replaced manual QA at scale. Powers evaluation across **15,000+ agents** and delivered **~7× faster iteration cycles**.
-- **🕉️ [VedicVoice](https://vivekchand.github.io)** — A Sanskrit digital library with AI-powered text-to-speech. Digitizing and giving voice to classical texts.
-- **🎧 HeyMetaMaya** — A voice-controlled AI music DJ — natural-language interface, built end-to-end in a week.
-- **🚗 Neural-Net Self-Driving RC Car** — A Raspberry Pi car that learned to drive itself with a neural network (2012, before it was cool).
+- **[🦞 ClawMetry](https://github.com/vivekchand/clawmetry)** (open source) : Real-time observability dashboard for AI agents. `pip install clawmetry && clawmetry`, zero config, read-only, DuckDB-first. Tracks cost, tokens, and behavior across 12+ agent runtimes (OpenClaw, NVIDIA NemoClaw, Claude Code, Codex, Cursor, Aider, Goose, and more).
+- **⚖️ Judge LLM Evaluation Framework** : Automated LLM-as-judge evaluation that replaced manual QA at scale. Powers evaluation across 15,000+ agents and delivered roughly 7x faster iteration cycles.
+- **🕉️ [VedicVoice](https://vedicvoice.app/)** : A Sanskrit digital library with AI-powered text-to-speech, giving voice to classical texts.
+- **🎧 [HeyMaya](https://heymaya.app/)** : A voice-controlled AI music DJ with a natural-language interface, built end to end in a week.
+- **🚗 Neural-Net Self-Driving RC Car** : A Raspberry Pi car that learned to drive itself with a neural network, back in 2012.
 
 ---
 
 ## 🛠️ What I'm Working On
 
-- **Scaling LLM evaluation in production** at Booking.com — driving customer-service AI accuracy from ~60% to **95%+** with automated eval loops instead of manual review.
-- **ClawMetry** — making AI-agent cost and behavior observable in real time. The meter for the "prompt-cache re-read tax" and per-runtime spend across the whole fleet.
-- **Agent infrastructure** — enforcement proxies, budget guardrails, and E2E-encrypted cloud sync for teams running many agents.
-- **Side quests** at the intersection of AI + culture (Sanskrit TTS, voice interfaces, hardware companions).
+- **Scaling LLM evaluation in production** at Booking.com, driving customer-service AI accuracy from around 60% to 95%+ with automated eval loops instead of manual review.
+- **ClawMetry**, making AI-agent cost and behavior observable in real time. The meter for the prompt-cache re-read tax and per-runtime spend across a whole fleet.
+- **Agent infrastructure** : enforcement proxies, budget guardrails, and end-to-end encrypted cloud sync for teams running many agents.
+- **Side quests** at the intersection of AI and culture, including Sanskrit TTS, voice interfaces, and hardware companions.
 
 ---
 
 ## 💼 Experience
 
-- **AI Engineering / Tech Lead — [Booking.com](https://booking.com)** (2020–present) · AI/ML for Customer Service, LLM evaluation at scale.
-- **Lead Engineer — ClassKlap / Eupheus Learning** · EdTech platform serving **500,000+ students**.
-- **Early Engineer (#3) — Recruiterbox / JazzHR** · Recruiting SaaS, ground-floor engineering.
-- **B.E. Computer Science** — Dr. Ambedkar Institute of Technology.
+- **AI Engineering / Tech Lead, [Booking.com](https://booking.com)** (2020 to present). AI/ML for Customer Service, LLM evaluation at scale.
+- **Lead Engineer, ClassKlap / Eupheus Learning.** EdTech platform serving 500,000+ students.
+- **Early Engineer (#3), Recruiterbox / JazzHR.** Recruiting SaaS, ground-floor engineering.
+- **B.E. Computer Science**, Dr. Ambedkar Institute of Technology.
 
 ---
 
@@ -54,7 +54,7 @@ I build AI/ML systems that ship — from LLM evaluation frameworks running acros
 
 ## 💛 Sponsor
 
-If ClawMetry or any of my open-source work saves you time, consider sponsoring — it keeps the OSS core free, funds the cloud infra I run, and lets me ship more.
+If ClawMetry or any of my open-source work saves you time, consider sponsoring. It keeps the OSS core free, funds the cloud infra I run, and lets me ship more.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-vivekchand-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/vivekchand)
 
