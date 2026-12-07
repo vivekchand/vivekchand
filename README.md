@@ -17,7 +17,7 @@ I build AI/ML systems that ship. From LLM evaluation frameworks running across t
 
 ## 🚀 Start Here
 
-- **[<img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> ClawMetry](https://github.com/vivekchand/clawmetry)** (open source) : Real-time observability dashboard for AI agents. `pip install clawmetry && clawmetry`, zero config, read-only, DuckDB-first. Tracks cost, tokens, and behavior across 12+ agent runtimes (OpenClaw, NVIDIA NemoClaw, Claude Code, Codex, Cursor, Aider, Goose, and more).
+- **[<img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> ClawMetry](https://github.com/vivekchand/clawmetry)** (open core) : Zero-config observability and governance for [32 AI agent runtimes](https://github.com/vivekchand/clawmetry/blob/main/SUPPORTED_RUNTIMES.txt), including Claude Code, Codex / ChatGPT Work, Hermes, OpenClaw and Cursor. Live cost, token, session and tool-call tracking, backed by local DuckDB storage. `pip install clawmetry && clawmetry`. Four runtimes are free; paid plans add the other 28, fleet monitoring and opt-in governance.
 - **[🔁 flywheel.md](https://flywheel.md)** (open standard) : The loop your AI coding agents follow to ship a change, prove it in production, and improve. A companion file to AGENTS.md and SOUL.md. ([repo](https://github.com/vivekchand/flywheel.md))
 - **[<img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> ClawMetry for Mac](https://github.com/vivekchand/clawmetry-mac)** (open source) : Native macOS menu-bar app for ClawMetry. Your agent fleet's cost and health, one click away in the menu bar.
 - **⚖️ Judge LLM Evaluation Framework** : Automated LLM-as-judge evaluation that replaced manual QA at scale. Powers evaluation across 15,000+ agents and delivered roughly 7x faster iteration cycles.
@@ -30,7 +30,7 @@ I build AI/ML systems that ship. From LLM evaluation frameworks running across t
 ## 🛠️ What I'm Working On
 
 - **Scaling LLM evaluation in production** at Booking.com, driving customer-service AI accuracy from around 60% to 95%+ with automated eval loops instead of manual review.
-- **ClawMetry**, making AI-agent cost and behavior observable in real time. The meter for the prompt-cache re-read tax and per-runtime spend across a whole fleet.
+- **ClawMetry**, making agent costs, sessions and tool calls visible in one place, with opt-in governance at supported action boundaries.
 - **Agent infrastructure** : enforcement proxies, budget guardrails, and end-to-end encrypted cloud sync for teams running many agents.
 - **Side quests** at the intersection of AI and culture, including Sanskrit TTS, voice interfaces, and hardware companions.
 
