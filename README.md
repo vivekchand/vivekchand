@@ -1,6 +1,6 @@
 # Hi, I'm Vivek 👋
 
-📍 Amsterdam · 🤖 AI Engineering @ [Booking.com](https://booking.com) · <img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> Building [ClawMetry](https://github.com/vivekchand/clawmetry)
+📍 Amsterdam · 🤖 AI Engineering @ [Booking.com](https://booking.com) · <img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> Building [ClawMetry](https://github.com/vivekchand/clawmetry) for digital & physical AI
 
 I build AI/ML systems that ship. From LLM evaluation frameworks running across thousands of agents in production, to open-source observability tools for autonomous agents. I like first-principles products with no bloat, and I care about shipping over polishing forever.
 
@@ -17,7 +17,7 @@ I build AI/ML systems that ship. From LLM evaluation frameworks running across t
 
 ## 🚀 Start Here
 
-- **[<img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> ClawMetry](https://github.com/vivekchand/clawmetry)** (open core) : Zero-config observability and governance for [32 AI agent runtimes](https://github.com/vivekchand/clawmetry/blob/main/SUPPORTED_RUNTIMES.txt), including Claude Code, Codex / ChatGPT Work, Hermes, OpenClaw and Cursor. Live cost, token, session and tool-call tracking, backed by local DuckDB storage. `pip install clawmetry && clawmetry`. Four runtimes are free; paid plans add the other 28, fleet monitoring and opt-in governance.
+- **[<img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> ClawMetry](https://github.com/vivekchand/clawmetry)** (open core) : Building observability and governance for **digital and physical AI**, from coding agents to robot arms, humanoids and drones. Supports [32 AI agent runtimes](https://github.com/vivekchand/clawmetry/blob/main/SUPPORTED_RUNTIMES.txt), including Claude Code, Codex / ChatGPT Work, Hermes, OpenClaw and Cursor. Live cost, token, session and tool-call tracking, backed by local DuckDB storage. `pip install clawmetry && clawmetry`. Four runtimes are free; paid plans add the other 28, fleet monitoring and opt-in governance.
 - **[🔁 flywheel.md](https://flywheel.md)** (open standard) : The loop your AI coding agents follow to ship a change, prove it in production, and improve. A companion file to AGENTS.md and SOUL.md. ([repo](https://github.com/vivekchand/flywheel.md))
 - **[<img src="./assets/clawmetry-icon.svg" width="22" height="22" alt="ClawMetry logo" align="absmiddle"> ClawMetry for Mac](https://github.com/vivekchand/clawmetry-mac)** (open source) : Native macOS menu-bar app for ClawMetry. Your agent fleet's cost and health, one click away in the menu bar.
 - **⚖️ Judge LLM Evaluation Framework** : Automated LLM-as-judge evaluation that replaced manual QA at scale. Powers evaluation across 15,000+ agents and delivered roughly 7x faster iteration cycles.
@@ -30,7 +30,7 @@ I build AI/ML systems that ship. From LLM evaluation frameworks running across t
 ## 🛠️ What I'm Working On
 
 - **Scaling LLM evaluation in production** at Booking.com, driving customer-service AI accuracy from around 60% to 95%+ with automated eval loops instead of manual review.
-- **ClawMetry**, making agent costs, sessions and tool calls visible in one place, with opt-in governance at supported action boundaries.
+- **ClawMetry for digital and physical AI**, connecting agent costs, reasoning and tool calls with robot telemetry, actions and failures. Building across robot arms, humanoids and drones, with opt-in governance at supported action boundaries.
 - **Agent infrastructure** : enforcement proxies, budget guardrails, and end-to-end encrypted cloud sync for teams running many agents.
 - **Side quests** at the intersection of AI and culture, including Sanskrit TTS, voice interfaces, and hardware companions.
 
